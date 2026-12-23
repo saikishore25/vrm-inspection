@@ -1,0 +1,30 @@
+[
+    {
+        "key" : "hole",
+        "value" : "Hole"
+    },
+    {
+        "key" : "nut",
+        "value" : "Nut"
+    },
+    {
+        "key" : "stud",
+        "value" : "Stud"
+    },
+    {
+        "key" : "weld_spot",
+        "value" : "Weld Spot"
+    },
+    {
+        "key" : "nut_backside",
+        "value" : "Nut Backside"
+    },
+    {
+        "key" : "stud_backside",
+        "value" : "Stud Backside"
+    },
+    {
+        "key" : "c_shape",
+        "value" : "C Shape"
+    }
+]

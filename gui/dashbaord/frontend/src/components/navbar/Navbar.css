@@ -1,0 +1,55 @@
+.navbar_main{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    padding: 15px 32px;
+    background-color: #fff;
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar_main_left_img{
+    width: 141px;
+    height: 36px;
+}
+
+.navbar_main_right_img{
+    width: 141px;
+    height: 52px;
+}
+
+.navbar_main_head_text_title{
+  font-size: 24px;
+  font-weight: bold;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: 1.25;
+  letter-spacing: normal;
+  text-align: left;
+  color: #101623;
+}
+
+.navbar_main_head_text_time{
+  font-size: 16px;
+  font-weight: 500;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: 1.25;
+  letter-spacing: normal;
+  text-align: left;
+  width: 200px;
+  color: #101623;
+}
+
+.navbar_main_head_text{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: center;
+  justify-content: center;
+}

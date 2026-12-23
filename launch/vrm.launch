@@ -1,0 +1,151 @@
+<launch>
+    <param name="data_collection_image_path" value="$(find vrm)/data/data_collection" />
+    <param name="ng_image_save_path" value="$(find vrm)/data/data_collection" />
+    <node name="npm_start_node" pkg="vrm" type="vrmUI.py" output="screen" />
+    <node name="node_server_node" pkg="vrm" type="nodeBackend.py" output="screen" />
+    <param name="log_folder" value="$(find vrm)/logs" />
+
+    <node name="rosbridge_websocket" pkg="rosbridge_server" type="rosbridge_websocket"
+        output="screen">
+        <param name="port" value="9090" />
+    </node>
+
+
+    <node name="camera_node_1" pkg="vrm" type="cameraNode.py" output="screen">
+        <param name="camera_id" value="camera_1" />
+        <param name="simulation_mode" value="false" />
+        <param name="rtsp_url" value="rtsp://admin:Eternal$12@192.168.1.201:554/live" />
+        <param name="camera_ip" value="192.168.1.201" />
+        <param name="simulation_image_path"
+            value="$(find vrm)/data/simulation_images/camera1/" />
+        <param name="data_collection_image_path" value="$(find vrm)/data/data_collection" />
+        <param name="ng_image_save_path" value="$(find vrm)/data/data_collection" />
+        <param name="basler" value="False" />
+    </node>
+    <node name="camera_node_2" pkg="vrm" type="cameraNode.py" output="screen">
+        <param name="camera_id" value="camera_2" />
+        <param name="simulation_mode" value="false" />
+        <param name="rtsp_url" value="rtsp://admin:Eternal$12@192.168.1.202:554/live" />
+        <param name="camera_ip" value="192.168.1.202" />
+        <param name="simulation_image_path"
+            value="$(find vrm)/data/simulation_images/camera2/" />
+        <param name="data_collection_image_path" value="$(find vrm)/data/data_collection" />
+        <param name="ng_image_save_path" value="$(find vrm)/data/data_collection" />
+        <param name="basler" value="False" />
+    </node>
+    <node name="camera_node_3" pkg="vrm" type="cameraNode.py" output="screen">
+        <param name="camera_id" value="camera_3" />
+        <param name="simulation_mode" value="false" />
+        <param name="rtsp_url" value="rtsp://admin:Eternal$12@192.168.1.203:554/live" />
+        <param name="camera_ip" value="192.168.1.203" />
+        <param name="simulation_image_path"
+            value="$(find vrm)/data/simulation_images/camera3/" />
+        <param name="data_collection_image_path" value="$(find vrm)/data/data_collection" />
+        <param name="ng_image_save_path" value="$(find vrm)/data/data_collection" />
+        <param name="basler" value="False" />
+    </node>
+    <node name="camera_node_4" pkg="vrm" type="cameraNode.py" output="screen">
+        <param name="camera_id" value="camera_4" />
+        <param name="simulation_mode" value="false" />
+        <param name="rtsp_url" value="rtsp://admin:Eternal$12@192.168.1.204:554/live" />
+        <param name="camera_ip" value="192.168.1.204" />
+        <param name="simulation_image_path"
+            value="$(find vrm)/data/simulation_images/camera4/" />
+        <param name="data_collection_image_path" value="$(find vrm)/data/data_collection" />
+        <param name="ng_image_save_path" value="$(find vrm)/data/data_collection" />
+        <param name="basler" value="False" />
+    </node>
+    <node name="camera_node_5" pkg="vrm" type="cameraNode.py" output="screen">
+        <param name="camera_id" value="camera_5" />
+        <param name="simulation_mode" value="false" />
+        <param name="rtsp_url" value="rtsp://admin:Eternal$12@192.168.1.205:554/live" />
+        <param name="camera_ip" value="192.168.1.205" />
+        <param name="simulation_image_path"
+            value="$(find vrm)/data/simulation_images/camera5/" />
+        <param name="data_collection_image_path" value="$(find vrm)/data/data_collection" />
+        <param name="ng_image_save_path" value="$(find vrm)/data/data_collection" />
+        <param name="basler" value="False" />
+    </node>
+    <node name="camera_node_6" pkg="vrm" type="cameraNode.py" output="screen">
+        <param name="camera_id" value="camera_6" />
+        <param name="simulation_mode" value="false" />
+        <param name="rtsp_url" value="rtsp://admin:Eternal$12@192.168.1.206:554/live" />
+        <param name="camera_ip" value="192.168.1.206" />
+        <param name="simulation_image_path"
+            value="$(find vrm)/data/simulation_images/camera6/" />
+        <param name="data_collection_image_path" value="$(find vrm)/data/data_collection" />
+        <param name="ng_image_save_path" value="$(find vrm)/data/data_collection" />
+        <param name="basler" value="False" />
+    </node>
+    <node name="camera_node_7" pkg="vrm" type="cameraNode.py" output="screen">
+        <param name="camera_id" value="camera_7" />
+        <param name="simulation_mode" value="false" />
+        <param name="rtsp_url" value="rtsp://admin:Eternal$12@192.168.2.207:554/live" />
+        <param name="camera_ip" value="192.168.2.207" />
+        <param name="simulation_image_path"
+            value="$(find vrm)/data/simulation_images/camera7/" />
+        <param name="data_collection_image_path" value="$(find vrm)/data/data_collection" />
+        <param name="ng_image_save_path" value="$(find vrm)/data/data_collection" />
+        <param name="basler" value="False" />
+    </node>
+        <node name="camera_node_8" pkg="vrm" type="cameraNode.py" output="screen">
+        <param name="camera_id" value="camera_8" />
+        <param name="simulation_mode" value="false" />
+        <param name="rtsp_url" value="rtsp://admin:Eternal$12@192.168.2.208:554/live" />
+        <param name="camera_ip" value="192.168.2.208" />
+        <param name="simulation_image_path"
+            value="$(find vrm)/data/simulation_images/camera8/" />
+        <param name="data_collection_image_path" value="$(find vrm)/data/data_collection" />
+        <param name="ng_image_save_path" value="$(find vrm)/data/data_collection" />
+        <param name="basler" value="False" />
+    </node>
+        <node name="camera_node_9" pkg="vrm" type="cameraNode.py" output="screen">
+        <param name="camera_id" value="camera_9" />
+        <param name="simulation_mode" value="false" />
+        <param name="rtsp_url" value="rtsp://admin:Eternal$12@192.168.2.209:554/live" />
+        <param name="camera_ip" value="192.168.2.209" />
+        <param name="simulation_image_path"
+            value="$(find vrm)/data/simulation_images/camera9/" />
+        <param name="data_collection_image_path" value="$(find vrm)/data/data_collection" />
+        <param name="ng_image_save_path" value="$(find vrm)/data/data_collection" />
+        <param name="basler" value="False" />
+    </node>
+
+
+    <node name="inspection_node" pkg="vrm" type="inferenceNode.py" output="screen">
+        <!-- Inference configuration -->
+        <param name="model_path" value="$(find vrm)/nn/vrm2.0_model_100p.pt" />
+        <param name="confidence_threshold" value="0.7" />
+        <param name="image_size" value="[3840, 2144]" />
+        <param name="num_cameras" value="9" />
+
+        <!-- Master labels folder -->
+        <param name="master_labels_folder" value="/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/data/master_labels" />
+    </node>
+
+
+    <!-- CAMERA 10 : Master Recipe Capture -->
+    <node name="master_recipe_capture_node" pkg="vrm" type="projectorNode.py" output="screen">
+        <param name="simulation_mode" value="false" />
+        <param name="rtsp_url" value="rtsp://admin:Eternal$12@192.168.1.18:554/live" />
+        <param name="camera_ip" value="192.168.1.18" />
+        <param name="port" value="554" />
+        <param name="username" value="admin" />
+        <param name="password" value="Eternal$12" />
+        <param name="simulation_image_base_path"
+            value="$(find vrm)/data/simulation_images/camera_10/" />
+        <param name="base_master_image" value="$(find vrm)/data/master_recipes" />
+    </node>
+
+    <!-- Launch the plc_node -->
+    <node name="plc_node" pkg="vrm" type="plcNode.py" output="screen">
+        <param name="simulation_mode" value="False" />
+        <param name="config" value="$(find vrm)/config/vrm.plc.json" />        
+        <param name="ip" value="192.168.3.250" />
+		<param name="port" value="502" />
+    </node>
+
+    <!-- <node name="log_node" pkg="vrm" type="lognode.py" output="screen">
+		
+	</node> -->
+</launch>

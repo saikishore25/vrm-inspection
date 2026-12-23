@@ -1,0 +1,702 @@
+
+.inspection_main{
+    display: flex;
+    flex-direction: row;
+    
+    padding: 35px 15px 20px 15px;
+    background-color: #f4f5f6;
+    overflow-x: hidden;
+    gap:12px;
+    z-index:10;
+}
+
+.inspection_hmi_main{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    max-height: max-content;
+    padding: 35px 15px 20px 15px;
+    background-color: #f4f5f6;
+    overflow-x: hidden;
+    gap:12px;
+    z-index:10;
+}
+
+.inspection_main_parent_buttons{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 12px;
+    width: 100%;
+}
+
+.inspection_main_create_button{
+    display: flex;
+    cursor: pointer;
+    justify-content: center;
+    align-items: center;
+    padding: 9px 14px;
+    border-radius: 8px;
+    background-color: #395dab;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+    height:max-content;
+    width: max-content;
+}
+
+.inspection_main_line{
+    width: 100%;
+    height: 2px;
+    background-color: #d3d6da;
+}
+
+.ant-tabs-tab-btn {
+  font-size: 16px !important;
+  font-weight: 600;
+  color: #222;
+}
+
+.inspection_main_body{
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.inspection_main_body_alarm{
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.inspection_main_body_title{
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #395dab;
+    padding: 9px 14px;
+    width: 200px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.inspection_main_body_content{
+    margin-top: -20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.inspection_main_body_content_left{
+    width: calc(80% - 12px);
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 32px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.inspection_main_body_content_alarm{
+
+    width: 100%;
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 24px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.inspection_main_body_content_right{
+    width: calc(20% - 12px);
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.inspection_main_body_content_right_top{
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.inspection_main_body_content_right_bottom_button{
+    display: flex;
+    cursor: pointer;
+    justify-content: center;
+    align-items: center;
+    padding: 9px 14px;
+    border-radius: 8px;
+    background-color: #ff7252;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+    width: 100%;
+}
+
+.inspection_main_body_content_right_title{
+    font-size: 16px;
+    font-weight: bold;
+    color: #707784;
+    background-color: #f4f5f6;
+    padding: 9px 14px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.inspection_main_body_content_right_buttons{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    margin-top: 16px;
+}
+
+.inspection_main_body_content_right_buttons_button{
+    display: flex;
+    cursor: pointer;
+    justify-content: center;
+    align-items: center;
+    padding: 9px 14px;
+    border-radius: 8px;
+    background-color: #395dab;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+    width: 100%;
+}
+
+.popup_overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(5px); 
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 999;
+}
+
+.inspection_main_body_content_right_buttons_button:disabled {
+  background-color: #ccc;
+  color: #666;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.inspection_main_cameras_not_connected{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+    height: 100vh;
+    justify-content:center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: 600;
+    color: #101623;
+    background-color: #f4f5f6;
+}
+
+.inspection_main_body_content_right_bottom_button:disabled {
+  background-color: #ccc;
+  color: #666;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.inspection-toggle {
+    position: sticky;
+    top: 70px;
+    z-index: 20;
+    background: white;
+}
+
+.ant-tabs-nav {
+  width: 100%;
+}
+
+.ant-tabs-nav-list {
+  display: flex;
+  width: 100%;
+}
+
+.ant-tabs-tab {
+  flex: 1;
+  justify-content: center;
+}
+
+.inspection_main_parent_div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: calc(78% - 12px);
+    height: calc(100vh - 100px);
+    gap:12px;
+    margin-top: 16px;
+    margin-bottom: 20px;
+}
+
+
+.inspection_main_cams{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 100%;
+    gap:12px;
+}
+
+.inspection_main_cam{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: stretch;
+    width: calc(33% - 6px);
+    height: 40.4%;
+    gap: 8px;
+    padding: 12px;
+    border-radius: 10px;
+    background-color: #fff;
+}
+
+.inspection_main_cam p{
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0;
+    color: #101623;
+}
+
+.inspection_cam_wrapper{
+    width: 100%;
+    aspect-ratio: 4 / 1.6;
+    background: #f4f5f6;
+    border-radius: 6px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inspection_cam_image{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.inspection_main_cam_no_image{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4f5f6;
+    border-radius: 6px;
+}
+
+.inspection_main_cam_no_image img{
+    width: 15%;
+    height: 15%;
+    object-fit: contain;
+}
+
+
+.inspection_main_status{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: calc(26% - 12px);
+    /* height: calc(100vh - 140px); */
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 12px;
+    margin-top: 60px;
+    /* overflow-y: auto; */
+    justify-content: space-between;
+}
+
+.inspection_main_status_child{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#inspection_main_status_button{
+    width: 100%;
+    height: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+    border-radius: 6px;
+    border: solid 1px;
+    background-color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.inspection_main_status_button_on{
+    color: #ff7252;
+    border-color: #ff7252;
+}
+
+.inspection_main_status_button_off{
+    color: #36b37e;
+    border-color: #36b37e;
+}
+
+.inspection_main_status_metadata{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background-color: #f4f5f6;
+    border-radius: 5px;
+    padding: 12px;
+}
+
+.inspection_main_status_metadata_item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #101623;
+}
+
+.inspection_main_status_metadata_item_head{
+    width: 40%;
+}
+
+.inspection_main_status_metadata_item_text{
+    width: calc(60% - 12px);
+    text-align: right;
+    padding: 6px;
+    background-color: #fff;
+}
+
+.inspection_main_status_result{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    background-color: #f4f5f6;
+    border-radius: 5px;
+    padding: 12px;
+}
+
+.background_ok{
+    background-color: #2d9569 !important;
+    color: #fff !important;
+}
+
+.background_rework{
+    background-color: #bc350d !important;
+    color: #fff !important;
+}
+
+.background_ng{
+    background-color: #d44828 !important;
+    color: #fff !important;
+}
+
+.background_white{
+    color: #101623 !important;
+}
+
+.inspection_main_status_result_item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.inspection_main_status_result_item p{
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.inspection_main_machine_state{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap:12px;
+    background-color: #f4f5f6;
+    border-radius: 5px;
+    padding: 12px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #101623;
+}
+
+.font_weight_600{
+    font-weight: 600 !important;
+}
+
+.inspection_main_cam_result{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap:4px;
+    border-radius: 5px;
+    font-size: 18px;
+    color: #101623;
+}
+
+.inspection_main_cam_result_item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap:4px;
+    width: 100%;
+    font-size: 16px;
+}
+
+.inspection_main_cam_result_head_title_text{
+    font-size: 18px;
+    font-weight: 600;
+    color: #101623;
+}
+
+.inspection_main_cam_result_item_cam{
+    background-color: #f4f5f6;
+    width: calc(60% - 4px);
+    padding: 8px;
+    text-align: center;
+}
+
+.inspection_main_cam_result_item_text{
+    background-color: #f4f5f6;
+    width: 40%;
+    padding: 8px;
+    text-align: center;
+}
+
+.bold-text{
+    font-weight: 600;
+}
+
+.inspection_main_hardware_status{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background-color: #f4f5f6;
+    border-radius: 5px;
+    padding: 12px;
+}
+
+.inspection_main_hardware_status_head{
+    font-size: 18px;
+    font-weight: 700;
+    color: #101623;
+}
+
+.inspection_main_hardware_status_item{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.inspection_main_hardware_status_item p{
+    font-size: 16px;
+    font-weight: 500;
+    color: #101623;
+}
+
+.inspection_main_hardware_status_item_title{
+    font-weight: 600;
+}
+
+.success_color_text{
+    color: #36b37e !important;
+}
+
+.failed_color_text{
+    color: #ff5630 !important;
+}
+
+.inspection_main_status_metadata_edit_button{
+    width: 100%;
+    height: 36px;
+    display: flex;
+    /* margin-top: 8px; */
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    border-radius: 6px;
+    background-color: #395dab;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    color: #fff;
+}
+
+.inspection_main_data_collection_heading{
+    padding: 12px 0px;
+}
+
+
+.hmi_main{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: flex-start;
+    min-height: 100vh;
+    background-color: #f4f5f6;
+    overflow-x: hidden;
+    gap: 32px;
+    z-index:10;
+    width: 100%;
+}
+
+.hmi_table{
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    width: calc(50% - 16px);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.hmi_manual_table{
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    width: calc(33% - 17px);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.hmi_manual_table_content{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.hmi_manual_table_content_buttons{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    width: 100%;
+}
+
+.hmi_manual_table_content_switch{
+    width: 80px;
+    height: 22px;
+}
+
+.hmi_manual_table_content_input{
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.hmi_manual_table_content_input p{
+    font-size: 16px;
+    font-weight:500;
+    color: #101623;
+}
+
+.inspection_main_create_button_disabled{
+    opacity: 0.6;
+    cursor: not-allowed;
+    background-color: #ccc;
+    color: #666;
+}
+/* Alarm screen wrapper */
+.inspection_main_body_parent_alarm {
+    display: flex;
+    gap: 24px;
+    width: 100%;
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+}
+
+/* Alarm column */
+.inspection_alarm_main {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 50%;
+}
+
+/* Alarm row */
+.inspection_alarm_main_content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 18px;
+    background: #f9fafb;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+    transition: all 0.25s ease;
+}
+
+/* Alarm label */
+.inspection_alarm_main_content p {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+/* ACTIVE (Bypass ON) */
+.inspection_alarm_main_content.active {
+    background: #ecfdf5;
+    border-color: #10b981;
+}
+
+.inspection_alarm_main_content.active p {
+    color: #065f46;
+}
+
+/* Ant Design Switch polish */
+.ant-switch {
+    min-width: 48px;
+}
+
+.ant-switch-checked {
+    background-color: #10b981 !important;
+}
+
+.ant-switch-inner {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Hover feedback */
+.inspection_alarm_main_content:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .inspection_main_body_parent_alarm {
+        flex-direction: column;
+    }
+
+    .inspection_alarm_main {
+        width: 100%;
+    }
+}

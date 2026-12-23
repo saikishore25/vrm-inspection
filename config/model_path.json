@@ -1,0 +1,3251 @@
+{
+    "default_varient": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/VRM_19012026.pt",
+            "imgsz": "(2144,3840)",
+            "conf": 0.3,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.7,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.7,
+            "device": 0
+        },
+        
+    "0120":{
+            "part_bend_detection_patchcore": {
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/0120/camera_8_croped_imagespatchcore_model_checkpoint/checkpoints/epoch=0-step=17.ckpt",
+                "imgsz": "192,384",
+                "conf": 0.5
+            }
+            
+        }
+    },
+    "W6013100N":{
+            "part_bend_detection_patchcore": {
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/W6013100N/camera_8/checkpoints/epoch=0-step=2.ckpt",
+                "imgsz": 192,
+                "conf": 0.585
+            },
+            "camera_5": {
+                "model_path": "/home/eternalrobotics/Models/W6013100N/camera_5/checkpoints/epoch=0-step=2.ckpt",
+                "imgsz": 224,
+                "conf": 0.50
+            },
+            "camera_2": {
+                "model_path": "/home/eternalrobotics/Models/W6013100N/camera_8/checkpoints/epoch=0-step=2.ckpt",
+                "imgsz": 224,
+                "conf": 0.50
+            }
+
+        }
+    },
+        "U3501410":{
+            "part_bend_detection_patchcore": {
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/U3501410/U3501410_models/camera_8/checkpoints/epoch=0-step=28.ckpt",
+                "imgsz": 192,
+                "conf": 0.35
+            },
+
+            "camera_2": {
+                "model_path": "/home/eternalrobotics/Models/U3501410/U3501410_models/camera_2/checkpoints/epoch=0-step=28.ckpt",
+                "imgsz": 192,
+                "conf": 0.50
+            }
+
+        }
+    },
+    "W601830N":{
+            "part_bend_detection_patchcore": {
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/W601830N/camera_8/checkpoints/epoch=0-step=4.ckpt",
+                "imgsz": 192,
+                "conf": 0.45
+            },
+            "camera_2": {
+                "model_path": "/home/eternalrobotics/Models/W601830N/camera_2/checkpoints/epoch=0-step=4.ckpt",
+                "imgsz": 224,
+                "conf": 0.55
+            },
+            "camera_5": {
+                "model_path": "/home/eternalrobotics/Models/W601830N/camera_5/checkpoints/epoch=0-step=4.ckpt",
+                "imgsz": 224,
+                "conf": 0.2
+            }
+
+        }
+    },
+    "W601950N":{
+            "part_bend_detection_patchcore": {
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/W601950N/camera_8/checkpoints/epoch=0-step=3.ckpt",
+                "imgsz": 192,
+                "conf": 0.4
+            },
+            "camera_2": {
+                "model_path": "/home/eternalrobotics/Models/W601950N/camera_2/checkpoints/epoch=0-step=3.ckpt",
+                "imgsz": 224,
+                "conf": 0.2
+            },
+            "camera_5": {
+                "model_path": "/home/eternalrobotics/Models/W601950N/camera_5/checkpoints/epoch=0-step=3.ckpt",
+                "imgsz": 224,
+                "conf": 0.26
+            }
+
+        }
+    },
+    "W6011350":{
+
+            "part_bend_detection_patchcore": {
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/W6011350/W6011350_models/camera_8/checkpoints/epoch=0-step=2.ckpt",
+                "imgsz": 192,
+                "conf": 0.4
+            },
+            "camera_2": {
+                "model_path": "/home/eternalrobotics/Models/W6011350/W6011350_models/camera_2/checkpoints/epoch=0-step=2.ckpt",
+                "imgsz": 192,
+                "conf": 0.2
+            },
+            "camera_5": {
+                "model_path": "//home/eternalrobotics/Models/W6011350/W6011350_models/camera_5/checkpoints/epoch=0-step=3.ckpt",
+                "imgsz": 192,
+                "conf": 0.26
+            }
+
+        }
+    },
+    "W6012080N":{
+            "part_bend_detection_patchcore": {
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/W6012080N/camera_8/checkpoints/epoch=0-step=3.ckpt",
+                "imgsz": 192,
+                "conf": 0.40
+            },
+            "camera_2": {
+                "model_path": "/home/eternalrobotics/Models/W6012080N/camera_2/checkpoints/epoch=0-step=6.ckpt",
+                "imgsz": 192,
+                "conf": 0.35
+            }
+
+        }
+    },
+        "2100": {
+            "part_location": {
+                "model_path": "/home/eternalrobotics/Models/best_part_iden_260326.pt",
+                "imgsz": 640,
+                "conf": 0.1,
+                "iou": 0.3,
+                "max_det": 1,
+                "device": 0
+            },
+            "part_bend_detection_patchcore": {
+                "camera_2": {
+                    "model_path": "/home/eternalrobotics/Models/2100/anamoly/2100_camera_2_360.ckpt",
+                    "imgsz": "(320,320)",
+                    "conf": 0.4
+                },
+                "camera_5": {
+                    "model_path": "/home/eternalrobotics/Models/2100/anamoly/2100_camera_5.ckpt",
+                    "imgsz": "(320, 320)",
+                    "conf": 0.50
+                }
+            }
+        },
+        "W6011930N": {
+            "part_bend_detection_patchcore": {
+                "camera_8": {
+                    "model_path": "/home/eternalrobotics/Models/W6011930N/camera_8_croped_imagespatchcore_model_checkpoint3/lightning_logs/version_0/checkpoints/epoch=0-step=2.ckpt",
+                    "imgsz": "(448,448)",
+                    "conf": 0.4
+                }
+            }
+        },
+        "28933": {
+            "part_bend_detection_patchcore": {
+                "camera_8": {
+                    "model_path": "/home/eternalrobotics/Models/28933/camera_8_croped_imagespatchcore_model_checkpoint/lightning_logs/version_0/checkpoints/epoch=0-step=2.ckpt",
+                    "imgsz": "(256,256)",
+                    "conf": 0.70
+                }
+            }
+        },
+        "U3503900N": {
+            "part_location": {
+                "model_path": "/home/eternalrobotics/Models/best_part_iden_260326.pt",
+                "imgsz": 640,
+                "conf": 0.1,
+                "iou": 0.3,
+                "max_det": 1,
+                "device": 0
+            },
+            "part_bend_detection_patchcore": {
+                "camera_2": {
+                    "model_path": "/home/eternalrobotics/Models/U350390N/camera_2/checkpoints/epoch=0-step=16.ckpt",
+                    "imgsz": 256,
+                    "conf": 0.8
+                },
+                "camera_5": {
+                    "model_path": "/home/eternalrobotics/Models/U350390N/camera_5/checkpoints/epoch=0-step=15.ckpt",
+                    "imgsz": 256,
+                    "conf": 0.60
+                },
+                "camera_8": {
+                    "model_path": "/home/eternalrobotics/Models/U350390N/camera_8/checkpoints/epoch=0-step=10.ckpt",
+                    "imgsz": 256,
+                    "conf": 0.8
+                }
+            }
+        },
+        "8231": {
+            "part_classification": {
+                "model_path": "/home/eternalrobotics/Models/cls/8231/weights/best.pt",
+                "imgsz": 640,
+                "device": 0,
+                "camera_id": [
+                    "camera_8"
+                ]
+            },
+            "part_bend_detection_patchcore": {
+                "camera_2": {
+                    "model_path": "/home/eternalrobotics/Models/8231/camera_2/checkpoints/epoch=0-step=3.ckpt",
+                    "imgsz": 192,
+                    "conf": 0.43
+                },
+                "camera_5": {
+                    "model_path": "/home/eternalrobotics/Models/8231/camera_5/checkpoints/epoch=0-step=3.ckpt",
+                    "imgsz": 192,
+                    "conf": 0.5
+                },
+                "camera_8": {
+                    "model_path": "/home/eternalrobotics/Models/8231/camera_8/checkpoints/epoch=0-step=3.ckpt",
+                    "imgsz": 192,
+                    "conf": 0.43
+                }
+            }
+        },
+        "8232": {
+            "part_classification": {
+                "model_path": "/home/eternalrobotics/Models/cls/8231/weights/best.pt",
+                "imgsz": 640,
+                "device": 0,
+                "camera_id": [
+                    "camera_8"
+                ]
+            },
+            "part_bend_detection_patchcore": {
+                "camera_2": {
+                    "model_path": "/home/eternalrobotics/Models/8232/camera_2/checkpoints/epoch=0-step=3.ckpt",
+                    "imgsz": 192,
+                    "conf": 0.43
+                },
+                "camera_5": {
+                    "model_path": "/home/eternalrobotics/Models/8232/camera_5/checkpoints/epoch=0-step=3.ckpt",
+                    "imgsz": 192,
+                    "conf": 0.5
+                },
+                "camera_8": {
+                    "model_path": "/home/eternalrobotics/Models/8232/camera_8/checkpoints/epoch=0-step=3.ckpt",
+                    "imgsz": 192,
+                    "conf": 0.43
+                }
+            }
+        },
+        "3410": {
+            "part_bend_detection_patchcore": {
+                "camera_2": {
+                    "model_path": "/home/eternalrobotics/Models/3410/camera_2/checkpoints/epoch=0-step=5.ckpt",
+                    "imgsz": 320,
+                    "conf": 0.45
+                },
+                "camera_8": {
+                    "model_path": "/home/eternalrobotics/Models/3410/camera_8/checkpoints/epoch=0-step=4.ckpt",
+                    "imgsz": 320,
+                    "conf": 0.6
+                }
+        }
+        },
+        "3400": {
+            "part_bend_detection_patchcore": {
+                "camera_2": {
+                    "model_path": "/home/eternalrobotics/Models/3400/camera_2/checkpoints/epoch=0-step=2.ckpt",
+                    "imgsz": 320,
+                    "conf": 0.40
+                },
+                "camera_5": {
+                    "model_path": "/home/eternalrobotics/Models/3400/camera_5/checkpoints/epoch=0-step=2.ckpt",
+                    "imgsz": 320,
+                    "conf": 0.55
+                }
+        }
+        },
+        "800N": {
+            "part_bend_detection_patchcore": {
+                "camera_5": {
+                    "model_path": "/home/eternalrobotics/Models/800N/camera_5_output/checkpoints/epoch=0-step=36.ckpt",
+                    "imgsz": 320,
+                    "conf": 0.47
+                },
+                "camera_2": {
+                    "model_path": "/home/eternalrobotics/Models/800N/camera_2_croped_images_output/checkpoints/epoch=0-step=47.ckpt",
+                    "imgsz": 320,
+                    "conf": 0.47
+                },
+                "camera_8": {
+                    "model_path": "/home/eternalrobotics/Models/800N/camera_2_croped_images_output/checkpoints/epoch=0-step=47.ckpt",
+                    "imgsz": 320,
+                    "conf": 0.95
+                }
+            }
+        },
+        "108212": {
+            "part_bend_detection_patchcore": {
+                "camera_8": {
+                    "model_path": "/home/eternalrobotics/Models/108212/camera_8/checkpoints/epoch=0-step=23.ckpt",
+                    "imgsz": 192,
+                    "conf": 0.90
+                },
+                "camera_2": {
+                    "model_path": "/home/eternalrobotics/Models/108212/camera_2/checkpoints/epoch=0-step=23.ckpt",
+                    "imgsz": 192,
+                    "conf": 0.90
+                },
+                "camera_5": {
+                    "model_path": "/home/eternalrobotics/Models/108212/camera_5/checkpoints/epoch=0-step=23.ckpt",
+                    "imgsz": 192,
+                    "conf": 0.80
+                }
+            }
+        },
+        "4450N": {
+            "part_bend_detection_patchcore": {
+                "camera_8": {
+                    "model_path": "/home/eternalrobotics/Models/4450N/camera_8/checkpoints/epoch=0-step=31.ckpt",
+                    "imgsz": 256,
+                    "conf": 0.80
+                }
+            }
+        },
+        "U3504460": {
+            "part_bend_detection_patchcore": {
+                "camera_8": {
+                    "model_path": "/home/eternalrobotics/Models/U3504460/camera_8/checkpoints/epoch=0-step=28.ckpt",
+                    "imgsz": 256,
+                    "conf": 0.90
+                }
+            }
+        },
+        "U350230": {
+            "part_bend_detection_patchcore": {
+                "camera_5": {
+                    "model_path": "/home/eternalrobotics/Models/U350230/camera_5_croped_imagespatchcore_model_checkpoint-20260415T092523Z-3-001/camera_5_croped_imagespatchcore_model_checkpoint/lightning_logs/version_0/checkpoints/epoch=0-step=5.ckpt",
+                    "imgsz": "(480,480)",
+                    "conf": 0.7
+                },
+                "camera_2": {
+                    "model_path": "/home/eternalrobotics/Models/U350230/camera_2_croped_imagespatchcore_model_checkpoint2-20260415T092620Z-3-001/camera_2_croped_imagespatchcore_model_checkpoint2/lightning_logs/version_0/checkpoints/epoch=0-step=5.ckpt",
+                    "imgsz": "(480,480)",
+                    "conf": 0.7
+                },
+                "camera_8": {
+                    "model_path": "/home/eternalrobotics/Models/U350230/camera_8_croped_imagespatchcore_model_checkpoint-20260415T092524Z-3-001/camera_8_croped_imagespatchcore_model_checkpoint/lightning_logs/version_0/checkpoints/epoch=0-step=5.ckpt",
+                    "imgsz": "(480,480)",
+                    "conf": 0.7
+                }
+            }
+        },
+        "S201160": {
+            "part_bend_detection_patchcore": {
+                "camera_7": {
+                    "model_path": "/home/eternalrobotics/Models/s201160/S201160_camera_7.ckpt",
+                    "imgsz": "(128,640)",
+                    "conf": 0.82
+                },
+                "camera_8": {
+                    "model_path": "/home/eternalrobotics/Models/s201160/S201160_camera_8_w640_h128.ckpt",
+                    "imgsz": "(128,640)",
+                    "conf": 0.82
+                },
+                "camera_9": {
+                    "model_path": "/home/eternalrobotics/Models/s201160/S201160_camera_9_w640_h128.ckpt",
+                    "imgsz": "(128,640)",
+                    "conf": 0.85
+                }
+            }
+        },
+        "750": {
+            "part_bend_detection_patchcore": {
+                "camera_7": {
+                    "model_path": "/home/eternalrobotics/Models/750/750_camera_7_w640_h128.ckpt",
+                    "imgsz": "(128,640)",
+                    "conf": 0.82
+                },
+                "camera_8": {
+                    "model_path": "/home/eternalrobotics/Models/750/750_camera_8_w640_h128.ckpt",
+                    "imgsz": "(128,640)",
+                    "conf": 0.82
+                },
+                "camera_9": {
+                    "model_path": "/home/eternalrobotics/Models/750/750_camera_9_w640_h128.ckpt",
+                    "imgsz": "(128,640)",
+                    "conf": 0.85
+                }
+            }
+        },
+        "S201100N": {
+            "part_bend_detection_patchcore": {
+                "camera_5": {
+                    "model_path": "/home/eternalrobotics/Models/S201100N/2026-04-17_11-52-06-410_croped_imagespatchcore_model_checkpoint/checkpoints/epoch=0-step=61.ckpt",
+                    "imgsz": "(1120,224)",
+                    "conf": 0.7
+                },
+                "camera_8": {
+                    "model_path": "/home/eternalrobotics/Models/S201100N/cam_8_2026-04-17_11-52-06-410_croped_imagespatchcore_model_checkpoint/checkpoints/epoch=0-step=77.ckpt",
+                    "imgsz": "(448,448)",
+                    "conf": 0.35
+                }
+                
+            }
+        },
+        "P1136850": {
+            "part_bend_detection_patchcore": {
+                "camera_2": {
+                    "model_path": "/home/eternalrobotics/Models/P1136850/P1136850_camera_2.ckpt",
+                    "imgsz": "(192,320)",
+                    "conf": 0.85
+                },
+                "camera_5": {
+                    "model_path": "/home/eternalrobotics/Models/P1136850/P1136850_camera_5.ckpt",
+                    "imgsz": "(192,320)",
+                    "conf": 0.85
+                },
+                "camera_8": {
+                    "model_path": "/home/eternalrobotics/Models/P1136850/P1136850_camera_8.ckpt",
+                    "imgsz": "(128,320)",
+                    "conf": 0.85
+                }
+            }
+        },
+        "W601241N": {
+            "part_bend_detection_patchcore": {
+                "camera_2": {
+                    "model_path": "/home/eternalrobotics/Models/W601241N/W601241N_camera_2.ckpt",
+                    "imgsz": "(192,640)",
+                    "conf": 0.7
+                },
+                "camera_5": {
+                    "model_path": "/home/eternalrobotics/Models/W601241N/W601241N_camera_5.ckpt",
+                    "imgsz": "(192,640)",
+                    "conf": 0.7
+                },
+                "camera_8": {
+                    "model_path": "/home/eternalrobotics/Models/W601241N/W601241N_camera_8.ckpt",
+                    "imgsz": "(128,640)",
+                    "conf": 0.85
+                }
+            }
+        },
+        "S201210": {
+            "part_bend_detection_patchcore": {
+                "camera_7": {
+                    "model_path": "/home/eternalrobotics/Models/S201210/S201210_camera_7.ckpt",
+                    "imgsz": "(128,640)",
+                    "conf": 0.82
+                },
+                "camera_8": {
+                    "model_path": "/home/eternalrobotics/Models/S201210/S201210_camera_8.ckpt",
+                    "imgsz": "(128,640)",
+                    "conf": 0.82
+                },
+                "camera_9": {
+                    "model_path": "/home/eternalrobotics/Models/S201210/S201210_camera_9.ckpt",
+                    "imgsz": "(128,640)",
+                    "conf": 0.85
+                }
+            }
+        },
+        "S201090N": {
+            "part_bend_detection_patchcore": {
+                "camera_2": {
+                    "model_path": "/media/eternalrobotics/MYUSB/S201090N/camera_2/camera_2_croped_imagespatchcore_model_checkpoint2/checkpoints/epoch=0-step=16.ckpt",
+                    "imgsz": "(320,960)",
+                    "conf": 0.68
+                },
+                "camera_8": {
+                    "model_path": "/home/eternalrobotics/Models/S201090N/camera_8_croped_imagespatchcore_model_checkpoint/checkpoints/epoch=0-step=12.ckpt",
+                    "imgsz": "(512,512)",
+                    "conf": 0.5
+                }
+            }
+        },
+        "U3502440": {
+            "part_bend_detection_patchcore": {
+                "camera_8": {
+                    "model_path": "/home/eternalrobotics/Models/U3502440/U3502440_camera_8.ckpt",
+                    "imgsz": "(320,320)",
+                    "conf": 0.6
+                }
+            }
+        },
+        "P113810N": {
+            "part_bend_detection_patchcore": {
+
+                "camera_8": {
+                    "model_path": "/home/eternalrobotics/Models/P13810N/P113810N_camera_8_w320_h160.ckpt",
+                    "imgsz": "(160,320)",
+                    "conf": 0.32
+                }
+            }
+        },
+        "1109": {
+            "part_bend_detection_patchcore": {
+                "camera_8": {
+                    "model_path": "/home/eternalrobotics/Models/1109/patchcore_model_checkpoint_1/checkpoints/epoch=0-step=96.ckpt",
+                    "imgsz": "(320,320)",
+                    "conf": 0.50
+                }
+            }
+        },
+        "3325": {
+            "part_bend_detection_patchcore": {
+                "camera_2": {
+                    "model_path": "/home/eternalrobotics/Models/3325/camera_2/checkpoints/epoch=0-step=6.ckpt",
+                    "imgsz": 192,
+                    "conf": 0.2
+                },
+                "camera_5": {
+                    "model_path": "/home/eternalrobotics/Models/3325/camera_5/checkpoints/epoch=0-step=7.ckpt",
+                    "imgsz": 192,
+                    "conf": 0.4
+                },
+                "camera_8": {
+                    "model_path": "/home/eternalrobotics/Models/3325/camera_8/checkpoints/epoch=0-step=7.ckpt",
+                    "imgsz": 192,
+                    "conf": 0.4
+                }
+            }
+        },
+        "3305": {
+            "part_bend_detection_patchcore": {
+                "camera_2": {
+                    "model_path": "/home/eternalrobotics/Models/3305/camera_2/checkpoints/epoch=0-step=4.ckpt",
+                    "imgsz": 192,
+                    "conf": 0.3
+                },
+                "camera_5": {
+                    "model_path": "/home/eternalrobotics/Models/3305/camera_2/checkpoints/epoch=0-step=4.ckpt",
+                    "imgsz": 192,
+                    "conf": 0.4
+                },
+                "camera_8": {
+                    "model_path": "/home/eternalrobotics/Models/3305/camera_8/checkpoints/epoch=0-step=3.ckpt",
+                    "imgsz": 192,
+                    "conf": 0.5
+                }
+            }
+        },
+        "W601270N":{
+            "part_bend_detection_patchcore": {
+                "camera_2": {
+                    "model_path": "/home/eternalrobotics/Models/W601270N/camera_2/checkpoints/epoch=0-step=23.ckpt",
+                    "imgsz": 192,
+                    "conf": 0.6
+                },
+                "camera_5": {
+                    "model_path": "/home/eternalrobotics/Models/W601270N/camera_5/checkpoints/epoch=0-step=23.ckpt",
+                    "imgsz": 192,
+                    "conf": 0.6
+                },
+                "camera_8": {
+                    "model_path": "/home/eternalrobotics/Models/W601270N/camera_8/checkpoints/epoch=0-step=18.ckpt",
+                    "imgsz": 192,
+                    "conf": 0.5
+                }
+            }
+        },
+        
+    "590": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/590/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "device": 0
+        },
+        "part_classification": {
+            "model_path": "/home/eternalrobotics/Models/cls/test_model_cls3/weights/best.pt",
+            "imgsz": 640,
+            "device": 0,
+            "camera_id": [
+                "camera_8"
+            ]
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.7,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.7,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.7,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/590/camera_8/epoch=0-step=3.ckpt",
+                "imgsz": "(320,320)",
+                "conf": 0.72
+            }
+        }
+    },
+    "10N":{
+            "part_location": {
+                "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+                "imgsz": 640,
+                "conf": 0.1,
+                "iou": 0.3,
+                "max_det": 1,
+                "device": 0
+            },
+            "presence_absence_model": {
+                "model_path": "/home/eternalrobotics/Models/10N/10N3/weights",
+                "imgsz": 640,
+                "conf": 0.2,
+                "iou": 0.3,
+                "device": 0
+            },
+                    "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.7,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.7,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.7,
+            "device": 0
+        },
+            "part_bend_detection_patchcore": {
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/10N/camera_8_croped_imagespatchcore_model_checkpoint/checkpoints/epoch=0-step=37.ckpt",
+                "imgsz": 192,
+                "conf": 0.585
+            },
+            "camera_2": {
+                "model_path": "/home/eternalrobotics/Models/10N/camera_2_croped_imagespatchcore_model_checkpoint3/checkpoints/epoch=0-step=27-v1.ckpt",
+                "imgsz": 224,
+                "conf": 0.50
+            }
+
+        }
+    },
+    "3340": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/Models/3340_identifaction/train/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/3340/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.7,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.7,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.7,
+            "device": 0
+        }
+    },
+    "600N": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/590/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.3,
+            "device": 0
+        },
+        "part_classification": {
+            "model_path": "/home/eternalrobotics/Models/cls/test_model_cls3/weights/best.pt",
+            "imgsz": 640,
+            "device": 0,
+            "camera_id": [
+                "camera_8"
+            ]
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.7,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.7,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.7,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/600N/DATApatchcore_model_checkpoint5/lightning_logs/version_0/checkpoints/epoch=0-step=4.ckpt",
+                "imgsz": 448,
+                "conf": 0.67
+            }
+        }
+    },
+    "111": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/VRM_19012026.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/111/camera_8/checkpoints/epoch=0-step=8.ckpt",
+                "imgsz": 192,
+                "conf": 0.4
+            },
+            "camera_2": {
+                "model_path": "/home/eternalrobotics/Models/111/camera_2/checkpoints/epoch=0-step=9.ckpt",
+                "imgsz": 192,
+                "conf": 0.4
+            },
+            "camera_5": {
+                "model_path": "/home/eternalrobotics/Models/111/camera_5/checkpoints/epoch=0-step=10.ckpt",
+                "imgsz": 192,
+                "conf": 0.4
+            }
+        }
+    },
+    
+    "8304":{
+            "part_bend_detection_patchcore": {
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/8304/camera_8_croped_imagespatchcore_model_checkpoint (1)/lightning_logs/version_0/checkpoints/epoch=0-step=9.ckpt",
+                "imgsz": "(1536,512)",        
+                "conf": 0.6
+            }
+        }
+        
+    },
+    "8303":{
+        "part_bend_detection_patchcore": {
+        "camera_8": {
+            "model_path": "/home/eternalrobotics/Models/8303/8303_models/camera_8/checkpoints/epoch=0-step=6.ckpt",
+            "imgsz": "(192,192)",        
+            "conf": 0.7
+        },
+        "camera_5": {
+            "model_path": "/home/eternalrobotics/Models/8303/8303_models/camera_5/checkpoints/epoch=0-step=7.ckpt",
+            "imgsz": 192,        
+            "conf": 0.65
+        },
+        "camera_2": {
+            "model_path": "/home/eternalrobotics/Models/8303/8303_models/camera_2/checkpoints/epoch=0-step=6.ckpt",
+            "imgsz": 320,        
+            "conf": 0.7
+        }
+    }
+        
+    },    
+    "8301":{
+        "part_bend_detection_patchcore": {
+        "camera_8": {
+            "model_path": "/home/eternalrobotics/Models/8301/8301_models/camera_8/checkpoints/epoch=0-step=2.ckpt",
+            "imgsz": "(1024,512)",        
+            "conf": 0.6
+        },
+        "camera_5": {
+            "model_path": "/home/eternalrobotics/Models/8301/8301_models/camera_5/checkpoints/epoch=0-step=2.ckpt",
+            "imgsz": 320,        
+            "conf": 0.6
+        },
+        "camera_2": {
+            "model_path": "/home/eternalrobotics/Models/8301/8301_models/camera_2/checkpoints/epoch=0-step=2.ckpt",
+            "imgsz": 320,        
+            "conf": 0.6
+        }
+    }
+        
+    },
+    "1101": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/1102/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.3,
+            "device": 0
+        },
+        "part_classification": {
+            "model_path": "/home/eternalrobotics/Models/cls/1101/weights/best.pt",
+            "imgsz": 640,
+            "device": 0,
+            "camera_id": [
+                "camera_5"
+            ]
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/1101/camera_8/checkpoints/epoch=0-step=13.ckpt",
+                "imgsz": 224,
+                "conf": 0.85
+            },
+            "camera_2": {
+                "model_path": "/home/eternalrobotics/Models/1101/camera_2/checkpoints/epoch=0-step=16.ckpt",
+                "imgsz": 224,
+                "conf": 0.70
+            },
+            "camera_5": {
+                "model_path": "/home/eternalrobotics/Models/1101/camera_5/checkpoints/epoch=0-step=10.ckpt",
+                "imgsz": 224,
+                "conf": 0.70
+            }
+        }
+    },
+    "1102": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/1102/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.3,
+            "device": 0
+        },
+        "part_classification": {
+            "model_path": "/home/eternalrobotics/Models/cls/1101/weights/best.pt",
+            "imgsz": 640,
+            "device": 0,
+            "camera_id": [
+                "camera_5"
+            ]
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/1102/camera_8/checkpoints/epoch=0-step=30.ckpt",
+                "imgsz": 256,
+                "conf": 0.80
+            },
+            "camera_2": {
+                "model_path": "/home/eternalrobotics/Models/1102/camera_2/checkpoints/epoch=0-step=29.ckpt",
+                "imgsz": 256,
+                "conf": 0.70
+            },
+            "camera_5": {
+                "model_path": "/home/eternalrobotics/Models/1102/camera_5/checkpoints/epoch=0-step=28.ckpt",
+                "imgsz": 256,
+                "conf": 0.70
+            }
+        }
+    },
+    "P113990": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/P113990/P113990/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/P113990/camera_8_v2_patchcore_model_checkpoint_v2/checkpoints/epoch=0-step=143.ckpt",
+                "imgsz": 442,
+                "conf": 0.5
+            }
+
+        }
+    },
+    "1310": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/1310/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/1310/camera_8/checkpoints/epoch=0-step=7.ckpt",
+                "imgsz": 256,
+                "conf": 0.95
+            },
+            "camera_2": {
+                "model_path": "/home/eternalrobotics/Models/1310/camera_2/checkpoints/epoch=0-step=5.ckpt",
+                "imgsz": 256,
+                "conf": 0.95
+            },
+            "camera_5": {
+                "model_path": "/home/eternalrobotics/Models/1310/camera_5/checkpoints/epoch=0-step=7.ckpt",
+                "imgsz": 256,
+                "conf": 0.95
+            }
+        }
+    },
+    "220N_not_working": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/Models/220N_part_identification/train2/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/220N/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        }
+    },
+    "970": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/970/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        }
+    },
+    "S201030Nbattery": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/Models/best_part_iden_260326.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/S201030Nbattery/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/S201030Nbattery/camera_8/checkpoints/epoch=0-step=7.ckpt",
+                "imgsz": 256,
+                "conf": 0.70
+            },
+            "camera_2": {
+                "model_path": "/home/eternalrobotics/Models/S201030Nbattery/camera_2/checkpoints/epoch=0-step=7.ckpt",
+                "imgsz": 256,
+                "conf": 0.70
+            },
+            "camera_3": {
+                "model_path": "/home/eternalrobotics/Models/S201030Nbattery/camera_3/checkpoints/epoch=0-step=7.ckpt",
+                "imgsz": 256,
+                "conf": 0.70
+            },
+            "camera_5": {
+                "model_path": "/home/eternalrobotics/Models/S201030Nbattery/camera_5/checkpoints/epoch=0-step=7.ckpt",
+                "imgsz": 256,
+                "conf": 0.80
+            }
+        }
+    },
+    "W601960N":{
+            "part_bend_detection_patchcore": {
+            "camera_2": {
+                "model_path": "/home/eternalrobotics/Models/W601960N/W601960N_models/camera_2/checkpoints/epoch=0-step=2.ckpt",
+                "imgsz": 192,
+                "conf": 0.5
+            },
+            "camera_5": {
+                "model_path": "/home/eternalrobotics/Models/W601960N/W601960N_models/camera_5/checkpoints/epoch=0-step=2.ckpt",
+                "imgsz": 192,
+                "conf": 0.5
+            },
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/W601960N/W601960N_models/camera_8/checkpoints/epoch=0-step=2.ckpt",
+                "imgsz": 192,
+                "conf": 0.5
+            }
+        }},
+    "W5010060N": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/W5010060N/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        }
+    },
+    
+    "W601260N": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/Models/W601260N/1260n4/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/W601260N/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+            "camera_2": {
+                "model_path": "/home/eternalrobotics/Models/W601260N/camera_2/checkpoints/epoch=0-step=2.ckpt",
+                "imgsz": 192,
+                "conf": 0.7
+            },
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/W601260N/camera_8/checkpoints/epoch=0-step=6.ckpt",
+                "imgsz": 192,
+                "conf": 0.5
+            },
+            "camera_5": {
+                "model_path": "/home/eternalrobotics/Models/W601260N/camera_5/checkpoints/epoch=0-step=2.ckpt",
+                "imgsz": 192,
+                "conf": 0.7
+            }
+        }
+    },
+    "30680": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/30680/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/30680/camera_8_croped_imagespatchcore_model_checkpoint/checkpoints/epoch=0-step=5.ckpt",
+                "imgsz": 192,
+                "conf": 0.4
+            },
+            "camera_2": {
+                "model_path": "/home/eternalrobotics/Models/30680/camera_2_croped_imagespatchcore_model_checkpoint/checkpoints/epoch=0-step=5.ckpt",
+                "imgsz": 192,
+                "conf": 0.4
+            },
+            "camera_5": {
+                "model_path": "/home/eternalrobotics/Models/30680/camera_5_croped_imagespatchcore_model_checkpoint/checkpoints/epoch=0-step=5.ckpt",
+                "imgsz": 192,
+                "conf": 0.4
+            }
+        }
+    },
+    "EBH00090": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/VRM_19012026.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/EBH00090/camera_8/checkpoints/epoch=0-step=28.ckpt",
+                "imgsz": 192,
+                "conf": 0.4
+            },
+            "camera_2": {
+                "model_path": "/home/eternalrobotics/Models/EBH00090/camera_2/checkpoints/epoch=0-step=26.ckpt",
+                "imgsz": 192,
+                "conf": 0.4
+            },
+            "camera_5": {
+                "model_path": "/home/eternalrobotics/Models/EBH00090/camera_5/checkpoints/epoch=0-step=28.ckpt",
+                "imgsz": 192,
+                "conf": 0.4
+            }
+        }
+    },
+    "S2011580": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/S2011580/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.05,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+            "camera_3": {
+                "model_path": "/home/eternalrobotics/Models/S2011580/camera_3/checkpoints/epoch=0-step=15.ckpt",
+                "imgsz": 192,
+                "conf": 0.35
+            },
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/S2011580/camera_8/checkpoints/epoch=0-step=14.ckpt",
+                "imgsz": 192,
+                "conf": 0.35
+            },
+            "camera_5": {
+                "model_path": "/home/eternalrobotics/Models/S2011580/camera_5/checkpoints/epoch=0-step=15.ckpt",
+                "imgsz": 192,
+                "conf": 0.25
+            },
+            "camera_2": {
+                "model_path": "/home/eternalrobotics/Models/S2011580/camera_2/checkpoints/epoch=0-step=15.ckpt",
+                "imgsz": 192,
+                "conf": 0.35
+            }
+        }
+    },
+    "W5011490N1111": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/W5011490N/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        }
+    },
+    "W501480N111": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/W5011490N/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.15,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        }
+    },
+    "W601940N": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/W601940N/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        }
+    },
+    "11990N": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/11990N/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.7,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/11990N/camera_8/checkpoints/epoch=0-step=30.ckpt",
+                "imgsz": 256,
+                "conf": 0.60
+            }
+        }
+    }
+},
+    "W50140N": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/W50140N/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        }
+    },
+    "4010":{
+            "part_bend_detection_patchcore": {
+            "camera_2": {
+                "model_path": "/home/eternalrobotics/Models/4010N/camera_2/checkpoints/epoch=0-step=3.ckpt",
+                "imgsz": 192,
+                "conf": 0.7
+            },
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/4010N/camera_8/checkpoints/epoch=0-step=5.ckpt",
+                "imgsz": 192,
+                "conf": 0.55
+            },
+            "camera_5": {
+                "model_path": "/home/eternalrobotics/Models/4010N/camera_5/checkpoints/epoch=0-step=4.ckpt",
+                "imgsz": 192,
+                "conf": 0.74
+            }
+        },
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/4010N/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        }
+    },
+    "P113240": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/checkpoint/model.ckpt",
+                "imgsz": 320,
+                "conf": 0.7
+            }
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/P113240/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        }
+    },
+    "122": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/122/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+            "camera_2": {
+                "model_path": "/home/eternalrobotics/Models/122/camera_2/checkpoints/epoch=0-step=21.ckpt",
+                "imgsz": 192,
+                "conf": 0.4
+            },
+            "camera_5": {
+                "model_path": "/home/eternalrobotics/Models/122/camera_5/checkpoints/epoch=0-step=22.ckpt",
+                "imgsz": 192,
+                "conf": 0.4
+            },
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/122/camera_8/checkpoints/epoch=0-step=23.ckpt",
+                "imgsz": 192,
+                "conf": 0.48
+            }
+        }
+    },
+    "Z1015800N": {
+        "part_bend_detection_patchcore": {
+            "camera_2": {
+                "model_path": "/home/eternalrobotics/Models/Z1015800N/camera_2/checkpoints/epoch=0-step=3.ckpt",
+                "imgsz": 192,
+                "conf": 0.40
+            },
+            "camera_5": {
+                "model_path": "/home/eternalrobotics/Models/Z1015800N/camera_5/checkpoints/epoch=0-step=3.ckpt",
+                "imgsz": 192,
+                "conf": 0.40
+            },
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/Z1015800N/camera_8/checkpoints/epoch=0-step=3.ckpt",
+                "imgsz": 192,
+                "conf": 0.45
+            }
+        },
+        
+    "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/Z1015800N/weights/best.pt",
+            "imgsz": "(128,128)",
+            "conf": 0.1,
+            "iou": 0.3,
+            "device": 0
+        },
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        }
+    },
+    "GSL": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/Models/best_part_iden_260326.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/GSL/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        }
+    },
+    "S2011590": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/S2011580/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.01,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/S2011590/camera_8/checkpoints/epoch=0-step=17.ckpt",
+                "imgsz": 192,
+                "conf": 0.35
+            },
+            "camera_3": {
+                "model_path": "/home/eternalrobotics/Models/S2011590/camera_3/checkpoints/epoch=0-step=17.ckpt",
+                "imgsz": 192,
+                "conf": 0.60
+            },
+            "camera_5": {
+                "model_path": "/home/eternalrobotics/Models/S2011590/camera_5/checkpoints/epoch=0-step=18.ckpt",
+                "imgsz": 192,
+                "conf": 0.25
+            }
+        }
+    },
+    "W50120N": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/W50120N/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.01,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+            "camera_2": {
+                "model_path": "/home/eternalrobotics/Models/W50120N/W50120N_camera_2.ckpt", 
+                "imgsz": "(112,320)",
+                "conf": 0.4
+            },
+            "camera_5": {
+                "model_path": "/home/eternalrobotics/Models/W50120N/W50120N_camera_5.ckpt",
+                "imgsz": "(112,320)",
+                "conf": 0.4
+            },
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/W50120N/W50120N_camera_8.ckpt",
+                "imgsz": "(320,320)",
+                "conf": 0.18
+            }
+        }
+    },
+
+    "4670N": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/4670N/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.3,
+            "device": 0
+        },
+        "part_classification": {
+            "model_path": "/home/eternalrobotics/Models/test_model_cls/weights/best.pt",
+            "imgsz": 640,
+            "device": 0,
+            "camera_id": [
+                "camera_5"
+            ]
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        }
+    },
+    "5780N": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/4670N/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.01,
+            "iou": 0.3,
+            "device": 0
+        },
+        "part_classification": {
+            "model_path": "/home/eternalrobotics/Models/test_model_cls/weights/best.pt",
+            "imgsz": 640,
+            "device": 0,
+            "camera_id": [
+                "camera_5"
+            ]
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+            "camera_2": {
+                "model_path": "/home/eternalrobotics/Models/5780N/camera_2_croped_imagespatchcore_model_checkpoint2/checkpoints/epoch=0-step=38.ckpt",
+                "imgsz": 448,
+                "conf": 0.9
+            },
+            "camera_5": {
+                "model_path": "/home/eternalrobotics/Models/5780N/camera_5_croped_imagespatchcore_model_checkpoint3/checkpoints/epoch=0-step=40.ckpt",
+                "imgsz": 448,
+                "conf": 0.9
+            }
+        }
+    },
+    "S201640": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/S201640/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        }
+    },
+    "W501220N": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/W501220N/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+            "camera_5": {
+                "model_path": "/home/eternalrobotics/Models/220N/220N_camera_5.ckpt",
+                "imgsz": "(320,320)",
+                "conf": 0.85
+            },
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/220N/220N_camera_8.ckpt",
+                "imgsz": "(640,160)",
+                "conf": 0.85
+            }
+        }
+    },
+    "W501230N": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/W501220N/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+            "camera_2": {
+                "model_path": "/home/eternalrobotics/Models/W501230N/W501230N_camera_2.ckpt",
+                "imgsz": "(320,320)",
+                "conf": 0.4
+            },
+            "camera_5": {
+                "model_path": "/home/eternalrobotics/Models/W501230N/W501230N_camera_5.ckpt",
+                "imgsz": "(320,320)",
+                "conf": 0.4
+            },
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/W501230N/W501230N_camera_8.ckpt",
+                "imgsz": "(160, 320)",
+                "conf": 0.4
+            }
+        }
+    },
+    "Z0009N": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/Z0009N/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        }
+    },
+    "U3504470fffff": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/U3504470/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        }
+    },
+    "W50130N": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/W50130N/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+            "camera_2": {
+                "model_path": "/home/eternalrobotics/Models/W50130N/W50130N_camera_2.ckpt",
+                "imgsz": "(112,320)",
+                "conf": 0.35
+            },
+            "camera_5": {
+                "model_path": "/home/eternalrobotics/Models/W50130N/W50130N_camera_5.ckpt",
+                "imgsz": "(112,320)",
+                "conf": 0.35
+            },
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/W50130N/W50130N_camera_8.ckpt",
+                "imgsz": "(320,320)",
+                "conf": 0.5
+            }
+        }
+    },
+    "Z00100N": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/Z00100N/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        }
+    },
+    "133": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/133/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+                "camera_2": {
+                    "model_path": "/home/eternalrobotics/Models/133/camera_2_croped_imagespatchcore_model_checkpoint2/checkpoints/epoch=0-step=124.ckpt",
+                    "imgsz": 192,
+                    "conf": 0.45
+                },
+                "camera_5": {
+                    "model_path": "/home/eternalrobotics/Models/133/camera_5_croped_imagespatchcore_model_checkpoint/checkpoints/epoch=0-step=112.ckpt",
+                    "imgsz": 224,
+                    "conf": 0.55
+                },
+                "camera_8": {
+                    "model_path": "/home/eternalrobotics/Models/133/camera_8_croped_imagespatchcore_model_checkpoint2/checkpoints/epoch=0-step=254.ckpt",
+                    "imgsz": "192,576",
+                    "conf": 0.50
+                }
+            }
+    },
+    "590N": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/590N/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+                "camera_8": {
+                    "model_path": "/home/eternalrobotics/Downloads/OneDrive_2026-05-25/camera_8_v2_patchcore_model_checkpoint (1)",
+                    "imgsz": "(192,192)",
+                    "conf": 0.6
+                },
+                "camera_5": {
+                    "model_path": "/home/eternalrobotics/Models/590N/NEW_patchcore_model/patchcore_model_checkpoint_1/checkpoints/epoch=0-step=80.ckpt",
+                    "imgsz": "(192,192)",
+                    "conf": 0.50
+                },
+                "camera_2": {
+                    "model_path": "/home/eternalrobotics/Models/590N/NEW_patchcore_model/cam_2_patchcore_model_checkpoint/checkpoints/epoch=0-step=79.ckpt",
+                    "imgsz": "(192,192)",
+                    "conf": 0.52
+                }
+            }
+    },
+    "PBL": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/PBL/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        }
+    },
+    "U350940FENDER": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/U350940FENDER/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        }
+    },
+    "W5014430rrrrrr": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/run_file_part/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/W5014430/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        }
+    },
+    "Z10100060N": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/Models/best_part_iden_260326.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/Z10100060N/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+            "camera_2": {
+                "model_path": "/home/eternalrobotics/Models/Z10100060N/Z10100060N_camera_2.ckpt",
+                "imgsz": "(96, 320",
+                "conf": 0.8
+            },
+            "camera_5": {
+                "model_path": "/home/eternalrobotics/Models/Z10100060N/Z10100060N_camera_5.ckpt",
+                "imgsz": "(96, 320)",
+                "conf": 0.8
+            },
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/Z10100060N/Z10100060N_camera_8.ckpt",
+                "imgsz": "(192, 320)",
+                "conf": 0.7
+            }
+        }
+    },
+    "1120N": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/Models/best_part_iden_260326.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/1120N/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+            "camera_5": {
+                "model_path": "/home/eternalrobotics/Models/1120N/camera_5patchcore_model_checkpoint_2/checkpoints/epoch=0-step=49.ckpt",
+                "imgsz": "(190,190)",
+                "conf": 0.65
+            },
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/1120N/1120N/1120N/patchcore_model_checkpoint_3/checkpoints/epoch=0-step=33.ckpt",
+                "imgsz": "(160,520)",
+                "conf": 0.50
+            }
+        }
+    },
+    "0119AU300180N": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/Models/0119AU300180N_new_oriantation_iden_0804/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/0119AU300180N_new_oriantation_p_a_0804/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+            "camera_5": {
+                "model_path": "/home/eternalrobotics/Models/0119AU300180N_new_oriantation_p_a_0804/0119AU300180N_camera_5.ckpt",
+                "imgsz": "(272, 320)",
+                "conf": 0.56
+            },
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/0119AU300180N_new_oriantation_p_a_0804/0119AU300180N_camera_8.ckpt",
+                "imgsz": "(320, 128)",
+                "conf": 0.76
+            }
+        }
+    },
+    "0119AU300170N": {
+        "part_location": {
+            "model_path": "/home/eternalrobotics/Models/0119AU300170N_part_ied_runfile/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.1,
+            "iou": 0.3,
+            "max_det": 1,
+            "device": 0
+        },
+        "presence_absence_model": {
+            "model_path": "/home/eternalrobotics/Models/0119AU300170N_p_a_runfile/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.05,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_coat_model": {
+            "model_path": "/home/eternalrobotics/Models/run_crop_coating_iden_model_26032026/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_det": {
+            "model_path": "/home/eternalrobotics/Models/run_defect_det_rust_model260326/run_defect_rust_model260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.97,
+            "iou": 0.3,
+            "device": 0
+        },
+        "class_lr": {
+            "model_path": "/home/eternalrobotics/catkin_ws/src/vrm_inspection_2.0/nn/class_LR.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "defect_cls": {
+            "model_path": "/home/eternalrobotics/Models/defect_cls_model_260326/weights/best.pt",
+            "imgsz": 640,
+            "conf": 0.3,
+            "iou": 0.4,
+            "device": 0
+        },
+        "part_bend_detection_patchcore": {
+            "camera_2": {
+                "model_path": "/home/eternalrobotics/Models/0119AU300170N_p_a_runfile/0119AU300170N_camera_2.ckpt",
+                "imgsz": "(224,320)",
+                "conf": 0.68
+            },
+            "camera_8": {
+                "model_path": "/home/eternalrobotics/Models/0119AU300170N_p_a_runfile/0119AU300170N_camera_8.ckpt",
+                "imgsz": "(320, 128)",
+                "conf":0.8
+            }
+        }
+    }
+}

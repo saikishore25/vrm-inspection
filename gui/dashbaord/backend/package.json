@@ -1,0 +1,46 @@
+{
+  "name": "vrm",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon index.js"
+  },
+  "author": "",
+  "type": "commonjs",
+  "license": "ISC",
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "axios": "^1.4.0",
+    "bcrypt": "^5.1.1",
+    "bcryptjs": "^2.4.3",
+    "body-parser": "^1.20.2",
+    "child_process": "^1.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-async-handler": "^1.2.0",
+    "jsonwebtoken": "^9.0.0",
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.7",
+    "moment": "^2.30.1",
+    "mysql2": "^3.0.0",
+    "next": "^13.5.4",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.10.1",
+    "nodemon": "^2.0.22",
+    "pdfkit": "^0.18.0",
+    "roslib": "^1.4.1",
+    "serverless-http": "^3.2.0",
+    "sharp": "^0.34.5",
+    "socket.io": "^4.8.3",
+    "winston": "^3.15.0"
+  },
+  "keywords": [],
+  "devDependencies": {
+    "@babel/core": "^7.23.0",
+    "@babel/plugin-proposal-class-properties": "^7.18.6",
+    "@babel/preset-env": "^7.22.20"
+  },
+  "description": ""
+}

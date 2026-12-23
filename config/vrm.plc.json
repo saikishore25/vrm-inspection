@@ -1,0 +1,198 @@
+{
+  "ip": "192.168.3.250",
+  "port": 502,
+  "vision_heart_beat": 550,
+  "alarm_status": 555,
+  "read": {
+    "input": {
+      "e_stop_1_x0": 500,
+      "e_stop_2_x1": 501,
+      "e_stop_3_x2": 502,
+      "raw_power_x3": 503,
+      "reset_pb_x4": 504,
+      "start_pb_x5": 505,
+      "guide_home_pb_x6": 506,
+      "guide_left_limit_x7": 507,
+      "guide_right_limit_x10": 508,
+      "arm_home_pb_x11": 509,
+      "auto_sw_x12": 510,
+      "manual_sw_x13": 511,
+      "reed_sw_extend_x14": 512,
+      "reed_sw_retract_x15": 513,
+      "pressure_sw_x16": 514,
+      "rh_door_sw_x17": 515,
+      "lh_door_sw_x20": 516
+    },
+    "output": {
+      "tl_red_y5": 530,
+      "tl_green_y6": 531,
+      "tl_yellow_y7": 532,
+      "buzzer_y10": 533,
+      "cyl_extend_y11": 534,
+      "cyl_retract_y12": 535,
+      "andon_red_y13": 536,
+      "andon_green_y14": 537,
+      "camera_light_1_y15": 538,
+      "camera_light_2_y16": 539
+    },
+    "vision": {
+      "vision_heart_beat": 550,
+      "inspection_start": 551,
+      "vision_trigger": 552,
+      "cam_grab_done": 553,
+      "inspection_result": 554,
+      "step_no": 556,
+      "conv_pitch_distance": 560,
+      "conv_fwd_pb": 561,
+      "conv_rev_pb": 562,
+      "guide_home_status": 563,
+      "guide_distance": 564,
+      "guide_execute": 565,
+      "guide_fwd_pb": 566,
+      "guide_rev_pb": 567,
+      "arm_position": 568,
+      "arm_execute": 569,
+      "arm_home_status": 570,
+      "arm_fwd_status": 571,
+      "arm_rev_status": 572,
+      "alaram_his_bypass":585
+
+    }
+  },
+  "write": {
+    "auto_sw_x12": 510,
+    "manual_sw_x13": 511,
+    "vision_heart_beat": 550,
+    "inspection_start": 551,
+    "check_bit":609,
+    "vision_trigger": 552,
+    "cam_grab_done": 553,
+    "inspection_result": 554,
+    "alarm_status": 555,
+    "step_no": 556,
+    "conv_pitch_distance": 560,
+    "conv_fwd_pb": 561,
+    "conv_rev_pb": 562,
+    "guide_home_pb_x6": 563,
+    "guide_home_status": 506,
+    "guide_distance": 564,
+    "guide_execute": 565,
+    "guide_fwd_pb": 566,
+    "guide_rev_pb": 567,
+    "arm_home_pb_x11": 570,
+    "arm_position": 568,
+    "arm_execute": 569,
+    "arm_home_status": 509,
+    "arm_fwd_status": 571,
+    "arm_rev_status": 572,
+    "guide_position_mode": 575,
+    "guide_jog_mode": 576,
+    "arm_position_mode": 577,
+    "arm_jog_mode": 578,
+    "pitch_position_mode": 573,
+    "pitch_jog_mode": 574,
+    "tl_red_y5": 530,
+    "tl_green_y6": 531,
+    "tl_yellow_y7": 532,
+    "buzzer_y10": 533,
+    "cyl_extend_y11": 534,
+    "cyl_retract_y12": 535,
+    "andon_red_y13": 536,
+    "andon_green_y14": 537,
+    "camera_light_1_y15": 538,
+    "camera_light_2_y16": 539,
+    "pitch_execute": 588,
+    "alarm_bypass": 585,
+    "alaram_his_bypass":585
+
+  },
+  "init": {
+    "cam_grab_done": 0,
+    "vision_trigger": 0,
+    "inspection_start": 0
+  },
+"alarm_comments": {
+      "1": {
+        "cause": "Communication break between the IPC and PLC.",
+        "remedy": "Check the physical Ethernet cable connection between IPC and PLC."
+      },
+      "2": {
+        "cause": "Conveyor servo motor overload, overheating, or communication fault.",
+        "remedy": "Check the servo drive error displayed on the servo controller."
+      },
+      "3": {
+        "cause": "Guide servo motor overload, overheating, or communication fault.",
+        "remedy": "Check the servo drive error displayed on the servo controller."
+      },
+      "4": {
+        "cause": "Rejection cylinder forward movement error due to low air pressure, faulty/loose extend reed switch, power supply issue, or damaged input wiring.",
+        "remedy": "Verify extend reed switch indication, check 24V supply to the reed switch, and inspect input wiring connections."
+      },
+      "5": {
+        "cause": "Rejection cylinder reverse movement error due to low air pressure, faulty/loose retract reed switch, power supply issue, or damaged input wiring.",
+        "remedy": "Verify retract reed switch indication, check 24V supply to the reed switch, and inspect input wiring connections."
+      },
+      "6": {
+        "cause": "Emergency Stop 1 activated, loose input wiring, or missing 24VDC supply.",
+        "remedy": "Release the E-Stop button, check input wiring, and verify 24VDC at the E-Stop terminal."
+      },
+      "7": {
+        "cause": "Emergency Stop 2 activated, loose input wiring, or missing 24VDC supply.",
+        "remedy": "Release the E-Stop button, check input wiring, and verify 24VDC at the E-Stop terminal."
+      },
+      "8": {
+        "cause": "Emergency Stop 3 activated, loose input wiring, or missing 24VDC supply.",
+        "remedy": "Release the E-Stop button, check input wiring, and verify 24VDC at the E-Stop terminal."
+      },
+      "9": {
+        "cause": "Grabbing operation timeout due to loose/disconnected cable between IPC and PLC or camera disconnection.",
+        "remedy": "Check cable connections, restore camera communication, restart the vision software, and restart the cycle."
+      },
+      "10": {
+        "cause": "Result timeout due to loose/disconnected cable between IPC and PLC or camera disconnection.",
+        "remedy": "Check cable connections, restore camera communication, restart the vision software, and restart the cycle."
+      },
+      "11": {
+        "cause": "Low air pressure, air valve OFF, air leakage, damaged pressure switch, fitting issue, wiring fault, or missing 24V supply.",
+        "remedy": "Verify air pressure (minimum 5 bar), turn ON air valve, inspect air pipes, check pressure switch and fittings, verify 24V supply, and inspect input wiring."
+      },
+      "12": {
+        "cause": "Main power supply failure, main power switch OFF, faulty MY2 relay (R1), loose wiring, or missing 24V supply at relay terminal.",
+        "remedy": "Wait for power restoration, turn ON main power switch, check MY2 relay operation, inspect wiring, and verify 24V supply at relay R1."
+      },
+      "13": {
+        "cause": "RH door open or improperly closed, misaligned/loose door sensor, strike plate misalignment, damaged sensor, or loose input wiring.",
+        "remedy": "Close the door properly, secure the sensor, align the strike plate, inspect wiring, and verify 24V supply to the sensor."
+      },
+      "14": {
+        "cause": "LH door open or improperly closed, misaligned/loose door sensor, strike plate misalignment, damaged sensor, or loose input wiring.",
+        "remedy": "Close the door properly, secure the sensor, align the strike plate, inspect wiring, and verify 24V supply to the sensor."
+      },
+      "15": {
+        "cause": "Guide overrun on the left side due to loose sensor mounting or sensor connection fault.",
+        "remedy": "Check guide physical position, ensure it does not move beyond the left sensor, and verify sensor mounting and electrical connections."
+      },
+      "16": {
+        "cause": "Guide overrun on the right side due to loose sensor mounting or sensor connection fault.",
+        "remedy": "Check guide physical position, ensure it does not move beyond the right sensor, and verify sensor mounting and electrical connections."
+      }
+  },
+  "alarm_bypass": {
+    "heart_bypass": 0,
+    "guide_servo_alarm_bypass": 1,
+    "conv_servo_alarm_bypass": 2,
+    "rej_cyl_fwd_timeout_error_bypass": 3,
+    "rej_cyl_rev_timeout_error_bypass": 4,
+    "e_stop_1_bypass": 5,
+    "e_stop_2_bypass": 6,
+    "e_stop_3_bypass": 7,
+    "cv_inspection_done_timeout_bypass": 8,
+    "cv_result_timeout_bypass": 9,
+    "air_pressure_low_bypass": 10,
+    "ups_status_bypass": 11,
+    "rh_door_alarm_bypass": 12,
+    "lh_door_alarm_bypass": 13,
+    "guide_lh_limit_alarm_bypass": 14,
+    "guide_rh_limit_alarm_bypass": 15
+  }
+}

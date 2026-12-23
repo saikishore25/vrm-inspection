@@ -1,0 +1,87 @@
+.minidrawer_div {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 240px;
+    top: 70px ;
+    display: flex;
+    flex-direction: column;
+    padding-left: 22px;
+    align-items: flex-start;
+    caret-color: transparent;
+    background-color: #FFFFFF ;
+}
+
+.list-element-parent{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.list-element{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    /* margin-top: 50px; */
+    padding: 10px;
+    width: 180px;
+    color: #707784;
+}
+
+.list-element:hover{
+    background-color: #F4F5F6;
+}
+
+.list-element-1{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 10px;
+    /* margin-top: 50px; */
+    position: fixed;
+    left: 32px;
+    bottom: 50px;
+    width: 180px;
+    color: #FF5630;
+}
+
+.list-element:hover{
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.icon_light_black{
+    display: block;
+    color: #a0a8b0 !important;
+}
+
+.icon_light_blue{
+    display: none !important;
+    
+}
+
+.list-element:hover .icon_light_blue{
+    display: block !important;
+    color: #395dab !important;
+}
+
+.list-element:hover .icon_light_black{
+    display: none !important ;
+}
+
+.list-element-1:hover{
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.list-element p,.list-element-1 p{
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 21px;
+}
+
+.list-element:hover .list-element-text{
+    color: #395DAB;
+}

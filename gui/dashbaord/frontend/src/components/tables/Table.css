@@ -1,0 +1,125 @@
+/* table{
+    width: 100%;
+    overflow: auto;
+    border-collapse: collapse; 
+} */
+.hmi_table_div {
+  margin-top: -20px;
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 8px; /* smooth rounded corners */
+  /* box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2); soft shadow all sides */
+  overflow: auto; /* ensures rounded corners apply */
+}
+
+.hmi_table_div th,
+td {
+  border-collapse: collapse;
+  text-align: start;
+  width: auto;
+  white-space: nowrap;
+  padding: 16px;
+}
+
+.hmi_table_div tbody td {
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 1%;
+  color: #101623;
+  height: 60px;
+}
+
+.hmi_table_div thead th {
+  color: #707784;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 1%;
+  height: 52px;
+}
+
+.hmi_table_div thead tr {
+  background-color: #f4f5f6;
+}
+
+.hmi_table_div tbody tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+
+.hmi_table_div tbody tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+.hmi_table_div .table_actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.hmi_table_div .table_actions_icon {
+  width: 40px;
+  height: 40px;
+  flex-grow: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.hmi_table_div .edit {
+  background-color: #395dab;
+}
+
+.hmi_table_div .delete {
+  background-color: #f4f5f6;
+}
+
+.hmi_table_div .selected-row {
+  border: 2px solid #395dab; /* highlight border */
+  background-color: rgba(57, 93, 171, 0.1); /* light background */
+}
+
+.hmi_table_div tbody tr {
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.hmi_table_div tbody tr:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.hmi_table_div .hmi_register {
+  width: 75px;
+  height: 35px;
+  border-radius: 6px;
+  background-color: #666;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+  color: #fff;
+  transition: background-color 0.3s ease;
+}
+
+.hmi_table_div .blinking {
+  background-color: green;
+}
+
+.delete_svg_bg{
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  background-color: #f4f5f6;
+  cursor: pointer;
+}

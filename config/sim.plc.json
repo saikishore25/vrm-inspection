@@ -1,0 +1,57 @@
+{
+  "input": {
+    "e_stop_1_x0": 0,
+    "e_stop_2_x1": 0,
+    "e_stop_3_x2": 0,
+    "raw_power_x3": 1,
+    "reset_pb_x4": 1,
+    "start_pb_x5": 1,
+    "guide_home_pb_x6": 1,
+    "guide_left_limit_x7": 1,
+    "guide_right_limit_x10": 2,
+    "arm_home_pb_x11": 1,
+    "auto_sw_x12": 1,
+    "manual_sw_x13": 0,
+    "reed_sw_extend_x14": 0,
+    "reed_sw_retract_x15": 0,
+    "pressure_sw_x16": 1,
+    "rh_door_sw_x17": 0,
+    "lh_door_sw_x20": 1
+  },
+  "output": {
+    "tl_red_y5": 1,
+    "tl_green_y6": 0,
+    "tl_yellow_y7": 1,
+    "buzzer_y10": 1,
+    "cyl_extend_y11": 1,
+    "cyl_retract_y12": 0,
+    "andon_red_y13": 0,
+    "andon_green_y14": 1,
+    "camera_light_1_y15": 1,
+    "camera_light_2_y16": 1
+  },
+  "vision": {
+    "vision_heart_beat": 1,
+    "inspection_start": 0,
+    "vision_trigger": 1,
+    "cam_grab_done": 1,
+    "inspection_result": 0,
+    "step_no": 1,
+
+    "conv_pitch_distance": 121,
+    "conv_fwd_pb": 1,
+    "conv_rev_pb": 1,
+
+    "guide_home_status": 1,
+    "guide_distance": 213,
+    "guide_execute": 0,
+    "guide_fwd_pb": 0,
+    "guide_rev_pb": 1,
+
+    "arm_position": 568,
+    "arm_execute": 0,
+    "arm_home_status": 0,
+    "arm_fwd_status": 0,
+    "arm_rev_status": 0
+  }
+}

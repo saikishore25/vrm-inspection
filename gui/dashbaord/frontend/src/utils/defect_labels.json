@@ -1,0 +1,14 @@
+[
+    { "key": "scratch", "value": "Scratch" }, 
+    { "key": "crack", "value": "Crack" },
+    { "key": "lr_marking", "value": "L & R Identification" },
+    { "key": "burr", "value": "Burr" },
+    { "key": "rust", "value": "Rust " },
+    { "key": "coating_plating", "value":"Coating Plating"},
+    { "key": "coating_black", "value":"Coating Black"},
+    { "key": "tack_welding", "value":"Tack Welding"},
+    { "key": "no_colour_part", "value":"No Colour Part"},
+    {"key": "bend","value":"Anomaly"}
+
+
+]

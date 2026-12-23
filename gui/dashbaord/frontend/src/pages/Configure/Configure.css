@@ -1,0 +1,258 @@
+.configure_main{
+    min-height: 100vh;
+    /* background-color: #F4F5F6; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+
+.configure_head_text{
+  /* width:1136px; */
+  /* flex-grow: 0; */
+  /* width: 100%; */
+  font-family: Inter;
+  font-size: 24px;
+  font-weight: 600;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: 1.25;
+  letter-spacing: normal;
+  text-align: left;
+  color: #101623;
+  margin-left: 30px;
+}
+
+.configure_add_models_button{
+  width: 134px;
+  height: 40px;
+  flex-grow: 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  border-radius: 10px;
+  background-color: #395dab;
+  cursor: pointer;
+}
+
+.configure_add_models_button p{
+  flex-grow: 0;
+  font-family: Inter;
+  font-size: 16px;
+  font-weight: 600;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: 1;
+  letter-spacing: normal;
+  text-align: left;
+  color: #fff;
+}
+
+.configure_model_name{
+  font-family: Inter !important;
+  font-size: 14px !important; 
+  font-weight: 600 !important;
+  font-stretch: normal !important;
+  font-style: normal !important;
+  line-height: 1.43 !important;
+  letter-spacing: 0.14px !important;
+  text-align: left !important;
+  color: #395dab !important;
+  cursor: pointer !important;
+}
+
+.dialog_title_left{
+  flex-grow: 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 12px;
+  padding: 0;
+}
+
+.dialog_title_right{
+  display: flex;
+  align-items: center;
+}
+
+.dialog_title_right:hover{
+  background-color: #f4f5f6;
+  border-radius: 5px;
+}
+
+.configure_dialog_content_main{
+  flex-grow: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  padding: 0;
+  margin: 40px 0px;
+}
+
+.configure_design_head{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+  width: 100%;
+  height: 68px;
+  flex-grow: 0;
+  margin: 40px 0px 0px 0px;
+}
+
+.configure_design_element{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.configure_design_element_1{
+    width: 292px;
+  height: 20px;
+  flex-grow: 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 74px;
+  padding: 0;
+}
+
+.configure_design_element_1_text{
+  flex-grow: 0;
+  font-family: Inter;
+  font-size: 14px;
+  font-weight: 600;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: 1.43;
+  letter-spacing: 0.14px;
+  text-align: left;
+  color: #101623;
+
+}
+
+.configure_design_element_2_text{
+  flex-grow: 0;
+  font-family: Inter;
+  font-size: 14px;
+  font-weight: 500;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: 1.43;
+  letter-spacing: 0.14px;
+  text-align: left;
+  color: #707784;
+
+}
+
+.configure_design_first_div{
+  width: 40px;
+  height: 40px;
+  flex-grow: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+.configure_design_first_div p{
+  flex-grow: 0;
+  font-family: PlusJakartaSans;
+  font-size: 20px;
+  font-weight: 600;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: 1;
+  letter-spacing: normal;
+  text-align: center;
+  color: #fff;
+}
+
+.configure_design_middle_div{
+  width: 140px;
+  height: 2px;
+  flex-grow: 0;
+  transform: rotate(-360deg);
+  background-color: #707784;
+}
+
+.config_cancel_button{
+  height: 48px;
+  flex-grow: 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border-radius: 10px;
+  background-color: transparent;
+  font-family: Inter;
+  font-size: 16px;
+  font-weight: 600;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: 1;
+  letter-spacing: normal;
+  text-align: left;
+  color: #395dab;
+  cursor: pointer;
+}
+
+.config_submit_button{
+    height: 48px;
+    flex-grow: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    border-radius: 10px;
+  font-family: Inter;
+  font-size: 16px;
+  font-weight: 600;
+  font-stretch: normal;
+  font-style: normal;
+  line-height: 1;
+  letter-spacing: normal;
+  text-align: left;
+  cursor: pointer;
+}
+
+
+
+.shift_timings{
+  display: flex;
+  margin-top: 30px;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 8px;
+}
+
+.select_view{
+  width: 100%;
+  height: 100%;
+  background-color: #f4f5f6;
+}
+.select_view img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  max-height: 300px;  
+}
+
+.select_view:hover{
+  box-shadow: 0 0 5px grey;
+  cursor: pointer;
+}

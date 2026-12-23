@@ -1,0 +1,239 @@
+.popup_main{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background-color: #fff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+    padding: 28px 20px;
+    width: 550px;
+    min-height: auto;
+    max-height: 90vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.popup_main_header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items:center ;
+    gap: 16px;
+    width: 100%;
+}
+
+.popup_main_header_close{
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.popup_main_line {
+  width: 100%;
+  height: 1px;
+  background-color: #e5e7eb;
+  flex-shrink: 0;
+}
+
+.popup_main_body{
+    padding: 6px 0 12px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.popup_main_body_inputs{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.popup_main_body_inputs p{
+    flex-grow: 0;
+    font-size: 14px;
+    font-weight: 600;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 1.43;
+    letter-spacing: normal;
+    text-align: left;
+    color: #232b39;
+}
+
+.popup_main_body_inputs_input_1{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: flex-start;
+    width: 100%;
+    align-items: center;
+}
+
+
+.popup_main_body_input_field_main{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 6px;
+}
+
+.popup_main_body_input_button{
+    height: 36px;
+    padding: 8px;
+    border-radius: 5px;
+    border: solid 1px #d3d6da;
+    background-color: #395dab;
+    color: #fff;
+}
+
+.popup_main_body_inputs_input_field{
+    width: 100%;
+    height: 36px;
+    align-self: stretch;
+    flex-grow: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 8px;
+    padding: 8px;
+    border-radius: 8px;
+    border: solid 1px #d3d6da;
+    background-color: #fff;
+}
+
+.popup_main_body_inputs_input_field_div{
+    width: 100%;
+    height: 36px;
+    align-self: stretch;
+    flex-grow: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 8px;
+    padding: 8px;
+    border-radius: 8px;
+    background-color: #fff;
+}
+
+.popup_main_body_buttons{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: space-between;
+    align-items:center ;
+    width: 100%;
+}
+
+.popup_main_body_button{
+    width: 30%;
+    height: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 1.25;
+    letter-spacing: normal;
+    text-align: left;
+    cursor: pointer;
+    background-color: #fff;
+}
+
+.cancel_button{
+    border: solid 1px  #ff5630;
+    color: #ff5630;
+}
+
+.clear_button{
+    border: solid 1px  #ff7252;
+    color: #ff7252;
+}
+
+.ok_button{
+    background-color: #395dab;
+    color: #fff;
+}
+
+.popup_main_error_text{
+  color: red !important;
+  font-weight: 400 !important;
+  font-size: 12px !important;
+}
+
+.dashboard_cancel_button{
+    color: #395dab !important;
+}
+
+.delete_cancel_button{
+    color: #a0a8b0 !important;
+}
+
+.delete_ok_button{
+    background-color: #ff5630 !important;
+    color: #fff !important;
+}
+
+.dashboard_ok_button{
+    background-color: #395dab;
+    color: #fff;
+}
+
+.popup_main_body_input_button:disabled {
+  background-color: #ccc;   /* gray background */
+  color: #666;              /* dimmed text */
+  cursor: not-allowed;      /* disabled pointer */
+  opacity: 0.6;             /* slightly transparent */
+}
+
+.popup_error_warning_main{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.popup_error_warning_main_child{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    border-radius: 5px;
+    padding: 12px;
+}
+
+.cause{
+    background-color: #fdecea;
+}
+
+.note{
+    background-color: #fff9db;
+}
+
+.remedy{
+    background-color: #e6f4ea;
+}
+
+.popup_error_warning_main_child p:first-of-type {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.popup_error_warning_main_child.time {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid #ddd;
+  font-size: 13px;
+  color: #444;
+}

@@ -1,0 +1,13 @@
+.input_title{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 24px;
+    align-items: center;
+    width: 100%;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    color: #1e1e1e;
+    margin-bottom: 6px;
+}
